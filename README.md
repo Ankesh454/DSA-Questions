@@ -10,9 +10,6 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 - Queue
 - Binary Search
 - Recursion
-- Trees
-- Graphs
-- Dynamic Programming
 - Greedy
 - Sliding Window
 - Two Pointers
